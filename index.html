@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeoTech - Desain & Multimedia Profesional</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'neon-green': '#39FF14',
+                        'dark-green': '#0D4F0D',
+                        'true-black': '#0a0a0a',
+                        'dark-gray': '#1a1a1a',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .text-glow {
+            text-shadow: 0 0 10px #39FF14;
+        }
+        .text-glow-lg {
+            text-shadow: 0 0 20px #39FF14;
+        }
+        .box-glow {
+            box-shadow: 0 0 20px rgba(57, 255, 20, 0.3);
+        }
+        .box-glow-lg {
+            box-shadow: 0 0 30px rgba(57, 255, 20, 0.5);
+        }
+        .icon-glow {
+            text-shadow: 0 0 15px #39FF14;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-true-black text-white">
+    <nav class="fixed w-full top-0 z-50 bg-dark-gray border-b-2 border-neon-green box-glow">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <a href="#" class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-neon-green rounded-lg flex items-center justify-center text-2xl text-true-black box-glow">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <span class="text-neon-green font-bold text-3xl text-glow">NeoTech</span>
+                </a>
+                
+                <button id="menuToggle" class="lg:hidden text-white text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <ul id="navMenu" class="hidden lg:flex gap-8">
+                    <li><a href="#home" class="nav-link text-white hover:text-neon-green transition-all duration-300">Home</a></li>
+                    <li><a href="#features" class="nav-link text-white hover:text-neon-green transition-all duration-300">Layanan</a></li>
+                    <li><a href="#about" class="nav-link text-white hover:text-neon-green transition-all duration-300">Tentang</a></li>
+                    <li><a href="#contact" class="nav-link text-white hover:text-neon-green transition-all duration-300">Kontak</a></li>
+                </ul>
+            </div>
+
+            <div id="mobileMenu" class="hidden lg:hidden pb-4">
+                <ul class="flex flex-col gap-4">
+                    <li><a href="#home" class="nav-link block text-white hover:text-neon-green transition-all duration-300">Home</a></li>
+                    <li><a href="#features" class="nav-link block text-white hover:text-neon-green transition-all duration-300">Layanan</a></li>
+                    <li><a href="#about" class="nav-link block text-white hover:text-neon-green transition-all duration-300">Tentang</a></li>
+                    <li><a href="#contact" class="nav-link block text-white hover:text-neon-green transition-all duration-300">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="pt-32 pb-20 lg:pt-40 lg:pb-32 bg-gradient-to-br from-true-black to-dark-gray relative overflow-hidden">
+        <div class="absolute inset-0 opacity-30">
+            <div class="absolute top-1/2 left-1/4 w-96 h-96 bg-neon-green rounded-full filter blur-3xl opacity-20"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-neon-green rounded-full filter blur-3xl opacity-20"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-neon-green mb-6 text-glow-lg">
+                    Wujudkan Visi Kreatif Anda
+                </h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-8 max-w-3xl mx-auto">
+                    NeoTech adalah perusahaan untuk solusi desain grafis dan multimedia profesional. 
+                    Kami menghadirkan kreativitas tanpa batas untuk brand Anda.
+                </p>
+                <a href="#contact" class="inline-block bg-neon-green text-true-black font-bold px-10 py-4 rounded-full text-lg hover:bg-green-400 transition-all duration-300 box-glow hover:box-glow-lg hover:-translate-y-1">
+                    Hubungi Kami <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 bg-dark-gray">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-neon-green text-center mb-16 text-glow">Layanan Kami</h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="bg-true-black border-2 border-neon-green rounded-2xl p-8 text-center transition-all duration-300 hover:-translate-y-3 box-glow hover:box-glow-lg">
+                    <div class="text-6xl text-neon-green mb-6 icon-glow">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h5 class="text-2xl font-bold text-neon-green mb-4">Desain Grafis</h5>
+                    <p class="text-gray-300 leading-relaxed">
+                        Menciptakan identitas visual yang kuat dan memorable untuk brand Anda. 
+                        Dari logo, branding kit, hingga marketing materials yang eye-catching.
+                    </p>
+                </div>
+
+                <div class="bg-true-black border-2 border-neon-green rounded-2xl p-8 text-center transition-all duration-300 hover:-translate-y-3 box-glow hover:box-glow-lg">
+                    <div class="text-6xl text-neon-green mb-6 icon-glow">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h5 class="text-2xl font-bold text-neon-green mb-4">Produksi Video</h5>
+                    <p class="text-gray-300 leading-relaxed">
+                        Layanan video production lengkap mulai dari konsep, shooting, hingga post-production. 
+                        Sempurna untuk promosi, company profile, dan konten digital.
+                    </p>
+                </div>
+
+                <div class="bg-true-black border-2 border-neon-green rounded-2xl p-8 text-center transition-all duration-300 hover:-translate-y-3 box-glow hover:box-glow-lg">
+                    <div class="text-6xl text-neon-green mb-6 icon-glow">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h5 class="text-2xl font-bold text-neon-green mb-4">Animasi & Motion</h5>
+                    <p class="text-gray-300 leading-relaxed">
+                        Animasi 2D/3D dan motion graphics yang dinamis untuk meningkatkan engagement. 
+                        Ideal untuk explainer videos, iklan, dan presentasi interaktif.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-20 bg-gradient-to-br from-dark-gray to-true-black">
+        <div class="container mx-auto px-4">
+            <div class="bg-dark-gray bg-opacity-80 border-2 border-neon-green rounded-2xl p-8 md:p-12 box-glow">
+                <h2 class="text-4xl font-bold text-neon-green mb-8 text-glow">Tentang NeoTech</h2>
+                
+                <div class="space-y-6 text-gray-200 text-lg leading-relaxed">
+                    <p>
+                        <strong class="text-neon-green">NeoTech</strong> adalah perusahaan kreatif yang berfokus pada layanan desain grafis dan multimedia profesional. 
+                        Didirikan dengan visi untuk menghadirkan solusi visual yang inovatif dan berkualitas tinggi, kami telah membantu 
+                        ratusan klien dari berbagai industri mewujudkan identitas brand mereka yang unik dan memorable.
+                    </p>
+                    <p>
+                        Tim kami terdiri dari desainer berpengalaman, videografer profesional, dan animator kreatif yang passionate 
+                        dalam menciptakan karya visual yang tidak hanya indah dipandang, tetapi juga efektif dalam menyampaikan pesan brand. 
+                        Kami menggunakan teknologi terkini dan tren desain modern untuk memastikan setiap proyek yang kami kerjakan 
+                        memiliki standar kualitas tertinggi.
+                    </p>
+                    <p>
+                        Dengan pendekatan yang kolaboratif dan customer-centric, kami berkomitmen untuk memahami kebutuhan unik setiap klien 
+                        dan menghasilkan solusi kreatif yang melebihi ekspektasi. Mari wujudkan visi kreatif Anda bersama NeoTech!
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mt-12">
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-neon-green text-glow">500+</div>
+                        <div class="text-gray-400 mt-2 font-medium">Proyek Selesai</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-neon-green text-glow">350+</div>
+                        <div class="text-gray-400 mt-2 font-medium">Klien Puas</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-neon-green text-glow">8+</div>
+                        <div class="text-gray-400 mt-2 font-medium">Tahun Pengalaman</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-4xl md:text-5xl font-bold text-neon-green text-glow">15+</div>
+                        <div class="text-gray-400 mt-2 font-medium">Tim Profesional</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-dark-gray">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-neon-green text-center mb-16 text-glow">Hubungi Kami</h2>
+            
+            <div class="max-w-3xl mx-auto">
+                <div class="bg-true-black border-2 border-neon-green rounded-2xl p-8 md:p-12 box-glow">
+                    <form action="mailto:talithadaliladifa@gmail.com" method="post" enctype="text/plain">
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="name" class="block text-neon-green font-semibold mb-3">Nama Lengkap</label>
+                                <input type="text" id="name" class="w-full bg-dark-gray border border-neon-green text-white px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-neon-green" placeholder="Masukkan nama Anda" required>
+                            </div>
+                            <div>
+                                <label for="email" class="block text-neon-green font-semibold mb-3">Email</label>
+                                <input type="email" id="email" class="w-full bg-dark-gray border border-neon-green text-white px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-neon-green" placeholder="email@gmail.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="grid md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label for="phone" class="block text-neon-green font-semibold mb-3">Nomor Telepon</label>
+                                <input type="tel" id="phone" class="w-full bg-dark-gray border border-neon-green text-white px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-neon-green" placeholder="08xx xxxx xxxx" required>
+                            </div>
+                            <div>
+                                <label for="service" class="block text-neon-green font-semibold mb-3">Layanan</label>
+                                <select id="service" class="w-full bg-dark-gray border border-neon-green text-white px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-neon-green" required>
+                                    <option value="">Pilih layanan</option>
+                                    <option value="design">Desain Grafis</option>
+                                    <option value="video">Produksi Video</option>
+                                    <option value="animation">Animasi & Motion</option>
+                                    <option value="other">Lainnya</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="mb-6">
+                            <label for="message" class="block text-neon-green font-semibold mb-3">Pesan / Detail Proyek</label>
+                            <textarea id="message" rows="5" class="w-full bg-dark-gray border border-neon-green text-white px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-neon-green" placeholder="Ceritakan tentang proyek Anda..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full bg-neon-green text-true-black font-bold px-10 py-4 rounded-full text-lg hover:bg-green-400 transition-all duration-300 box-glow hover:box-glow-lg">
+                            <i class="fas fa-paper-plane mr-2"></i> Kirim Pesan
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-true-black border-t-2 border-neon-green py-12 box-glow">
+        <div class="container mx-auto px-4 text-center">
+            <div class="text-neon-green font-bold text-3xl mb-6 text-glow">
+                <i class="fas fa-film"></i> NeoTech
+            </div>
+            
+            <div class="flex justify-center gap-6 mb-8">
+                <a href="https://www.facebook.com" target="_blank" class="text-white text-3xl transition-all duration-300 hover:scale-125">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com" target="_blank" class="text-white text-3xl transition-all duration-300 hover:scale-125">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.twitter.com" target="_blank" class="text-white text-3xl transition-all duration-300 hover:scale-125">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="https://www.linkedin.com" target="_blank" class="text-white text-3xl transition-all duration-300 hover:scale-125">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="https://www.youtube.com" target="_blank" class="text-white text-3xl transition-all duration-300 hover:scale-125">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+            
+            <div class="text-gray-500 pt-6 border-t border-gray-700">
+                <p>&copy; 2025 NeoTech. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+        
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        window.addEventListener('scroll', () => {
+            let current = '';
+            const sections = document.querySelectorAll('section');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= (sectionTop - 100)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            document.querySelectorAll('.nav-link').forEach(link => {
+                link.classList.remove('text-neon-green');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('text-neon-green');
+                }
+            });
+        });
+
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
